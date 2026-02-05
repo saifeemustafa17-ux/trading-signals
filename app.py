@@ -15,7 +15,7 @@ symbols = {
 
 
 def get_data(ticker):
-    df = yf.Ticker(ticker).history(period="3mo", interval="5m")
+    df = yf.Ticker(ticker).history(period="3mo", interval="15m")
     df["ema20"] = ta.ema(df.Close, 20)
     df["rsi"] = ta.rsi(df.Close, 14)
     return df.dropna()
@@ -58,3 +58,4 @@ for i, (name, ticker) in enumerate(symbols.items()):
 # auto refresh every 60 sec
 time.sleep(60)
 st.experimental_rerun()
+
