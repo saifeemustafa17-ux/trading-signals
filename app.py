@@ -56,6 +56,7 @@ for i, (name, ticker) in enumerate(symbols.items()):
 
 
 # auto refresh every 60 sec
-time.sleep(60)
+time.sleep(300)
 st.experimental_rerun()
+
 
